@@ -6,10 +6,13 @@ Welcome to Java21❤️! We appreciate your interest in contributing to our proj
 
 1. [Getting Start](#getting-started)
 > 1.1. [How to contribute](#how-to-contribute)
-2. [Suggesting Enhancements](#suggesting-enhancements)
-3. [Code Contributions](#code-contributions)
-
-
+2. [Suggesting enhancements](#suggesting-enhancements)
+3. [Code contributions](#code-contributions)
+4. [Development setup](#development-setup)
+5. [Coding guidelines](#coding-guidelines)
+5. [Coding guidelines](#coding-guidelines)
+5. [Code of Conduct](#code-of-conduct)
+5. [License](#License)
 
 # Getting Started
 Before you start contributing, please familiarize yourself with our project's goals and objectives. You can find more information about our project on our [website](https://yourprojectwebsite.com/) or by reviewing our [README](https://github.com/yourusername/yourproject/blob/main/README.md).
